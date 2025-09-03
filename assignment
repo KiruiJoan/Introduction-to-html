@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn how to create a basic, accessible, and SEO-friendly HTML5 web page using semantic tags.">
+  <title>Joan's SEO assigmment</title>
+
+  <!-- Basic SEO and Accessibility Considerations -->
+  <link rel="canonical" href="https://www.example.com/basic-html5-page">
+  <meta name="author" content="jojo">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header, nav, main, aside, footer {
+      padding: 1em;
+      margin: 0 auto;
+      max-width: 960px;
+    }
+    nav a {
+      margin-right: 15px;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header role="banner">
+    <h1>Welcome to My Website</h1>
+    <p>Guide to semantic HTML, accessibility, and SEO basics.</p>
+  </header>
+
+  <nav role="navigation" aria-label="Main menu">
+    <ul>
+      <li><a href="#home">home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#sidebar">Sidebar</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main role="main">
+    <section id="about">
+      <h2>About us</h2>
+      <p>A beginner-friendly example of how to structure an HTML5 web page using best practices for accessibility and SEO. </p>
+    </section>
+
+    <article id="article" aria-labelledby="main-article-title">
+      <h2 id="main-article-title">How Semantic HTML Improves Accessibility</h2>
+      <p>Semantic HTML elements give meaning to the structure of your web content, which helps both search engines and assistive technologies understand your content better.</p>
+      <img src="semantic-html.png" alt="Diagram showing HTML5 semantic layout structure" width="600" />
+    </article>
+
+    <aside id="sidebar" role="complementary" aria-labelledby="sidebar-title">
+      <h2 id="sidebar-title">Quick Tips</h2>
+      <ul>
+        <li>headings: H1 → H2 → H3</li>
+        <li>description</li>
+        <li>Narok</li>
+        <li>blue color</li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer role="contentinfo" id="contact">
+    <h2>Contact</h2>
+    <p>Created by <a href="mailto:you@example.com">Joan Kirui</a> – All rights reserved.</p>
+  </footer>
+</body>
+</html>
